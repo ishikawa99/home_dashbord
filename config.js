@@ -12,7 +12,7 @@ window.DASHBOARD_CONFIG = {
     // Google Cloud で作成した OAuth クライアントID（ウェブアプリ）。空欄の間は「デモ表示」になります。
     // 予定の取得方式。'google'=ブラウザでGoogleにログインして直接取得（約1時間ごとに再ログインが必要な場合あり）
     //              'firestore'=Apps Script がFirebaseに書き込んだ予定を読む（Googleの再ログイン不要。README参照）
-    source: 'google',
+    source: 'firestore',
     googleClientId: '500673253020-mjrcknmr4nqd8lun83p2v7iitktm4hdl.apps.googleusercontent.com',
     refreshMin: 3,
     staleMin: 15,
